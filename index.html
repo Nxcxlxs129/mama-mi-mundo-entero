@@ -1,0 +1,265 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#29251f">
+    <meta name="description" content="Un pequeño rincón hecho con mucho amor para mamá.">
+    <title>Mamá, mi mundo entero ❤️</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<!-- Música de fondo -->
+<audio id="backgroundMusic" loop>
+    <source src="assets/music/musica.mp3" type="audio/mpeg">
+    Tu navegador no puede reproducir audio.
+</audio>
+
+<button class="music-button" id="musicButton" aria-label="Reproducir música">
+    <span id="musicIcon">♫</span>
+    <span id="musicText">Música</span>
+</button>
+
+<!-- PORTADA -->
+<header class="hero" id="inicio">
+    <div class="hero-overlay"></div>
+
+    <div class="floating-particles" aria-hidden="true">
+        <span>✿</span>
+        <span>✧</span>
+        <span>❀</span>
+        <span>✧</span>
+        <span>✿</span>
+    </div>
+
+    <div class="hero-content">
+        <p class="eyebrow">Un pequeño regalo hecho con amor</p>
+
+        <h1>Mamá, mi<br><span>mundo entero</span></h1>
+
+        <div class="ornament">❀</div>
+
+        <p class="hero-description">
+            En este pequeño rincón guardé un poquito
+            de todo el amor que siento por ti.
+        </p>
+
+        <button class="main-button" id="startButton">
+            Comenzar nuestro viaje
+            <span>♥</span>
+        </button>
+
+        <p class="hero-footer">Con todo mi amor, para ti.</p>
+    </div>
+
+    <a href="#historia" class="scroll-indicator">
+        <span>Desliza suavemente</span>
+        <div class="scroll-line"></div>
+    </a>
+</header>
+
+<main>
+
+    <!-- INTRODUCCIÓN -->
+    <section class="intro section-padding reveal" id="historia">
+        <p class="section-label">Nuestra historia</p>
+        <h2>Una vida llena de<br><span>momentos contigo</span></h2>
+
+        <div class="ornament">✿</div>
+
+        <p class="intro-text">
+            A veces las palabras no son suficientes para expresar
+            todo lo que significas para mí. Por eso quise reunir
+            algunos recuerdos, momentos y sentimientos en un
+            pequeño lugar que siempre puedas visitar.
+        </p>
+    </section>
+
+    <!-- GALERÍA -->
+    <section class="gallery-section section-padding">
+        <div class="section-heading reveal">
+            <p class="section-label">Recuerdos que llevo conmigo</p>
+            <h2>Pequeños momentos,<br><span>grandes recuerdos</span></h2>
+            <p>
+                Cada fotografía guarda una parte de nuestra historia.
+                Y cada recuerdo tiene un lugar especial en mi corazón.
+            </p>
+        </div>
+
+        <div class="gallery-grid" id="galleryGrid">
+            <!-- Las fotografías se generan desde JavaScript -->
+        </div>
+    </section>
+
+    <!-- AGRADECIMIENTO -->
+    <section class="thanks-section section-padding reveal" id="gracias">
+        <div class="thanks-content">
+            <p class="section-label">Algo que quiero decirte</p>
+
+            <h2>Gracias por ser<br><span>mi mamá</span></h2>
+
+            <div class="ornament">❀</div>
+
+            <p>
+                Gracias por cada abrazo, por cada consejo,
+                por preocuparte por mí incluso cuando no lo digo.
+                Gracias por tus esfuerzos, por tus sacrificios
+                y por nunca dejar de apoyarme.
+            </p>
+
+            <p>
+                Admiro la mujer fuerte que eres, tu cariño,
+                tu alegría y esa forma tan tuya de hacerme sentir
+                que siempre tengo un lugar al que volver.
+            </p>
+
+            <p class="signature">Te amo muchísimo, mamá. ♥</p>
+        </div>
+    </section>
+
+    <!-- MI LUGAR SEGURO -->
+    <section class="safe-section section-padding reveal" id="hogar">
+        <div class="safe-card">
+            <p class="section-label">Mi lugar seguro</p>
+
+            <h2>Mi hogar no es un lugar,<br><span>eres tú.</span></h2>
+
+            <div class="ornament">✿</div>
+
+            <p>
+                Porque sin importar dónde esté, saber que te tengo
+                hace que todo sea un poquito más fácil.
+                Tu cariño es ese refugio al que siempre quiero volver.
+            </p>
+
+            <p class="safe-highlight">
+                Si tuviera que elegir nuevamente,
+                volvería a elegirte como mi mamá.
+            </p>
+        </div>
+    </section>
+
+    <!-- CARTA FINAL -->
+    <section class="letter-section section-padding" id="carta">
+        <div class="letter-heading reveal">
+            <p class="section-label">Unas últimas palabras</p>
+            <h2>Una carta para<br><span>mi persona favorita</span></h2>
+            <p>Hay algo que quiero que leas con mucho cariño.</p>
+        </div>
+
+        <div class="envelope-container reveal">
+            <div class="envelope" id="envelope">
+                <div class="envelope-back"></div>
+
+                <div class="letter-paper">
+                    <p class="letter-greeting">Para mi querida mamá:</p>
+
+                    <div class="letter-body">
+                        <p>
+                            No sé si alguna vez voy a encontrar las
+                            palabras exactas para agradecerte todo
+                            lo que has hecho por mí.
+                        </p>
+
+                        <p>
+                            Gracias por cuidarme, por apoyarme,
+                            por enseñarme y por estar presente
+                            incluso en los momentos difíciles.
+                            Sé que muchas veces has dejado cosas
+                            de lado por verme bien, y quiero que
+                            sepas que valoro cada uno de esos esfuerzos.
+                        </p>
+
+                        <p>
+                            Eres una mujer increíble. Tu fuerza,
+                            tu cariño y tu forma de ser son cosas
+                            que siempre voy a admirar.
+                        </p>
+
+                        <p>
+                            Quiero que nunca dudes de lo importante
+                            que eres para mí. No importa cuánto
+                            crezca ni a dónde me lleve la vida,
+                            siempre voy a necesitar tus abrazos,
+                            tus consejos y esa forma tan especial
+                            que tienes de hacerme sentir en casa.
+                        </p>
+
+                        <p>
+                            Si algún día llegas a olvidar lo
+                            importante que eres para mí, vuelve aquí.
+                            Porque en cualquier lugar, en cualquier
+                            momento y en cualquier vida, siempre
+                            te elegiría como mi mamá.
+                        </p>
+
+                        <p class="letter-final">
+                            Te amo con todo mi corazón.<br>
+                            Eres y siempre serás mi mundo entero.
+                        </p>
+                    </div>
+
+                    <p class="letter-signature">Con amor, tu hijo. ♥</p>
+                </div>
+
+                <div class="envelope-front"></div>
+                <div class="envelope-flap"></div>
+                <div class="envelope-heart">♥</div>
+            </div>
+
+            <button class="main-button letter-button" id="openLetterButton">
+                Abrir mi carta
+                <span>♥</span>
+            </button>
+
+            <p class="letter-hint" id="letterHint">
+                Hay palabras que salen directamente del corazón.
+            </p>
+        </div>
+    </section>
+
+    <!-- VISOR DE FOTOGRAFÍAS -->
+    <div class="photo-viewer" id="photoViewer" aria-hidden="true">
+        <button class="viewer-close" id="closeViewer" aria-label="Cerrar">×</button>
+
+        <div class="viewer-content">
+            <img id="viewerImage" src="" alt="Fotografía del recuerdo">
+
+            <div class="viewer-description">
+                <p class="section-label">Un recuerdo especial</p>
+                <h2 id="viewerTitle"></h2>
+                <p id="viewerText"></p>
+            </div>
+
+            <div class="viewer-navigation">
+                <button id="previousPhoto" aria-label="Fotografía anterior">←</button>
+                <span id="photoCounter">1 / 4</span>
+                <button id="nextPhoto" aria-label="Fotografía siguiente">→</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- DESPEDIDA -->
+    <footer class="footer-section">
+        <div class="ornament">❀</div>
+        <h2>Te amo, mamá.</h2>
+        <p>Gracias por ser mi mundo entero.</p>
+        <span>Hecho con todo mi amor ♥</span>
+    </footer>
+
+</main>
+
+</body>
+
+<!-- Se utiliza para oscurecer el fondo al abrir la carta -->
+<div class="letter-backdrop" id="letterBackdrop"></div>
+
+</html>
