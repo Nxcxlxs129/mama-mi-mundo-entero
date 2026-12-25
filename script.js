@@ -193,6 +193,7 @@ let isMusicPlaying = false;
 
 async function playMusic() {
     try {
+        backgroundMusic.currentTime = 0;
         await backgroundMusic.play();
 
         isMusicPlaying = true;
